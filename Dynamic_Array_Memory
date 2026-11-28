@@ -1,0 +1,41 @@
+#include <stdio.h>
+#include <stdlib.h>
+int main()
+{
+    int *arr;       // Pointer to store the address of the dynamic array
+    int n, i;
+    // Read the size of the array from the user
+    printf("Enter the number of elements: ");
+    if (scanf("%d", &n) != 1 || n <= 0)
+    {
+        printf("Invalid size!\n");
+        return 1;
+    }
+    // Dynamically allocate memory for n integers
+    arr = (int *)malloc(n * sizeof(int));
+    // Check whether memory allocation was successful
+    if (arr == NULL)
+    {
+        printf("Memory allocation failed!\n");
+        return 1;
+    }
+    // Read elements into the dynamically allocated array
+    printf("Enter %d elements:\n", n);
+    for (i = 0; i < n; i++)
+    {
+        scanf("%d", &arr[i]);
+    }
+    // Display the elements of the array
+    printf("\nElements of the dynamically allocated array are:\n");
+
+    for (i = 0; i < n; i++)
+    {
+        printf("%d ", arr[i]);
+    }
+    // Release the dynamically allocated memory
+    free(arr);
+    // Set the pointer to NULL after freeing the memory
+    arr = NULL;
+    printf("\n\nMemory has been successfully released.\n");
+    return 0;
+}
