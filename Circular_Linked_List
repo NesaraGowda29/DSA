@@ -1,0 +1,150 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+struct node {
+    int data;
+    struct node *next;
+};
+
+struct node* getnode() {
+    struct node *newnode;
+    newnode = (struct node*)malloc(sizeof(struct node));
+    if (newnode == NULL) {
+        printf("Memory allocation failed!\n");
+        exit(0);
+    }
+    return newnode;
+}
+
+struct node *first = NULL;
+
+void insert_front() {
+    struct node *newnode = getnode();
+    struct node *temp;
+    printf("Enter data to insert at front: ");
+    scanf("%d", &newnode->data);
+
+    if (first == NULL) {
+        first = newnode;
+        newnode->next = first; // circular link
+    } else {
+        temp = first;
+        while (temp->next != first)
+            temp = temp->next;
+        newnode->next = first;
+        temp->next = newnode;
+        first = newnode;
+    }
+}
+
+void insert_rear() {
+    struct node *newnode = getnode();
+    struct node *temp;
+    printf("Enter data to insert at rear: ");
+    scanf("%d", &newnode->data);
+
+    if (first == NULL) {
+        first = newnode;
+        newnode->next = first;
+    } else {
+        temp = first;
+        while (temp->next != first)
+            temp = temp->next;
+        temp->next = newnode;
+        newnode->next = first;
+    }
+}
+
+void delete_front() {
+    struct node *temp, *last;
+    if (first == NULL) {
+        printf("List is empty, cannot delete.\n");
+        return;
+    }
+
+    if (first->next == first) { // Only one node
+        printf("Deleted element: %d\n", first->data);
+        free(first);
+        first = NULL;
+        return;
+    }
+
+    temp = first;
+    last = first;
+
+    while (last->next != first)
+        last = last->next;
+
+    printf("Deleted element: %d\n", temp->data);
+    first = first->next;
+    last->next = first;
+    free(temp);
+}
+
+void delete_rear() {
+    struct node *temp, *prev;
+    if (first == NULL) {
+        printf("List is empty, cannot delete.\n");
+        return;
+    }
+
+    if (first->next == first) {
+        printf("Deleted element: %d\n", first->data);
+        free(first);
+        first = NULL;
+        return;
+    }
+
+    temp = first;
+    while (temp->next != first) {
+        prev = temp;
+        temp = temp->next;
+    }
+
+    printf("Deleted element: %d\n", temp->data);
+    prev->next = first;
+    free(temp);
+}
+
+void display() {
+    struct node *temp;
+    if (first == NULL) {
+        printf("List is empty.\n");
+        return;
+    }
+
+    printf("Circular Linked List elements: ");
+    temp = first;
+    do {
+        printf("%d -> ", temp->data);
+        temp = temp->next;
+    } while (temp != first);
+    printf("(back to first)\n");
+}
+
+int main() {
+    int choice;
+    while (1) {
+        printf("\n--- Circular Linked List Operations ---\n");
+        printf("1. Insert at Front\n");
+        printf("2. Insert at Rear\n");
+        printf("3. Delete from Front\n");
+        printf("4. Delete from Rear\n");
+        printf("5. Display\n");
+        printf("6. Exit\n");
+        printf("Enter your choice: ");
+        if (scanf("%d", &choice) != 1)
+            return 0;
+
+        switch (choice) {
+        case 1: insert_front(); break;
+        case 2: insert_rear(); break;
+        case 3: delete_front(); break;
+        case 4: delete_rear(); break;
+        case 5: display(); break;
+        case 6: exit(0);
+        default: printf("Invalid choice! Please try again.\n");
+        }
+    }
+    return 0;
+}
