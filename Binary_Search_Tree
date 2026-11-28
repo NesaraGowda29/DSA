@@ -1,0 +1,167 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+/* Structure of a BST node */
+struct node {
+    int data;
+    struct node *l;
+    struct node *r;
+};
+
+/* Insert a value into the BST (duplicates are ignored) */
+struct node *insert(struct node *t, int x) {
+    if (t == NULL) {
+        t = (struct node *)malloc(sizeof(struct node));
+        t->data = x;
+        t->l = NULL;
+        t->r = NULL;
+    }
+    else if (x < t->data) {
+        t->l = insert(t->l, x);
+    }
+    else if (x > t->data) {
+        t->r = insert(t->r, x);
+    }
+
+    return t;
+}
+
+/* Inorder traversal: Left -> Root -> Right */
+void inorder(struct node *t) {
+    if (t != NULL) {
+        inorder(t->l);
+        printf("%d ", t->data);
+        inorder(t->r);
+    }
+}
+
+/* Preorder traversal: Root -> Left -> Right */
+void preorder(struct node *t) {
+    if (t != NULL) {
+        printf("%d ", t->data);
+        preorder(t->l);
+        preorder(t->r);
+    }
+}
+
+/* Postorder traversal: Left -> Right -> Root */
+void postorder(struct node *t) {
+    if (t != NULL) {
+        postorder(t->l);
+        postorder(t->r);
+        printf("%d ", t->data);
+    }
+}
+
+/* Find height of the BST */
+int height(struct node *t) {
+    int leftHeight, rightHeight;
+
+    if (t == NULL) {
+        return 0;
+    }
+
+    leftHeight = height(t->l);
+    rightHeight = height(t->r);
+
+    if (leftHeight > rightHeight) {
+        return leftHeight + 1;
+    }
+    else {
+        return rightHeight + 1;
+    }
+}
+
+/* Search for a key in the BST */
+int search(struct node *t, int key) {
+    while (t != NULL) {
+        if (key == t->data) {
+            return 1;
+        }
+        else if (key < t->data) {
+            t = t->l;
+        }
+        else {
+            t = t->r;
+        }
+    }
+
+    return 0;
+}
+
+/* Zigzag (spiral) level-order traversal */
+void zigzag(struct node *root) {
+    struct node *queue[100];
+    struct node *temp;
+
+    int front = 0, rear = 0;
+    int i, levelSize;
+    int leftToRight = 1;
+    int buffer[100];
+
+    if (root == NULL) {
+        return;
+    }
+
+    queue[rear++] = root;
+
+    while (front < rear) {
+        levelSize = rear - front;
+
+        for (i = 0; i < levelSize; i++) {
+            temp = queue[front++];
+
+            if (leftToRight) {
+                buffer[i] = temp->data;
+            }
+            else {
+                buffer[levelSize - 1 - i] = temp->data;
+            }
+
+            if (temp->l != NULL) {
+                queue[rear++] = temp->l;
+            }
+
+            if (temp->r != NULL) {
+                queue[rear++] = temp->r;
+            }
+        }
+
+        for (i = 0; i < levelSize; i++) {
+            printf("%d ", buffer[i]);
+        }
+
+        leftToRight = !leftToRight;
+    }
+}
+
+int main() {
+    int values[] = {6, 9, 5, 2, 8, 15, 24, 14, 7, 8, 5, 2};
+    int n = sizeof(values) / sizeof(values[0]);
+    int i, key = 7;
+
+    struct node *root = NULL;
+
+    /* Insert values into the BST */
+    for (i = 0; i < n; i++) {
+        root = insert(root, values[i]);
+    }
+
+    printf("Inorder: ");
+    inorder(root);
+
+    printf("\nPreorder: ");
+    preorder(root);
+
+    printf("\nPostorder: ");
+    postorder(root);
+
+    printf("\nZigzag: ");
+    zigzag(root);
+
+    printf("\nKey %d %s\n", key, search(root, key) ? "found" : "not found");
+
+    printf("Height = %d\n", height(root));
+
+    return 0;
+}
