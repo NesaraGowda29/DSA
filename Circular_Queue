@@ -1,0 +1,163 @@
+#include <stdio.h>
+#define SIZE 5
+
+int queue[SIZE];
+int front = -1, rear = -1;
+
+int isEmpty()
+{
+    return front == -1;
+}
+
+int isFull()
+{
+    return (rear + 1) % SIZE == front;
+}
+
+void enqueue(int value)
+{
+    if (isFull())
+    {
+        printf("Queue Overflow!\n");
+        return;
+    }
+
+    if (isEmpty())
+        front = 0;
+
+    rear = (rear + 1) % SIZE;
+    queue[rear] = value;
+
+    printf("%d inserted successfully.\n", value);
+}
+
+void dequeue()
+{
+    if (isEmpty())
+    {
+        printf("Queue Underflow!\n");
+        return;
+    }
+
+    printf("Deleted element: %d\n", queue[front]);
+
+    if (front == rear)
+    {
+        front = rear = -1;
+    }
+    else
+    {
+        front = (front + 1) % SIZE;
+    }
+}
+
+void peek()
+{
+    if (isEmpty())
+        printf("Queue is empty.\n");
+    else
+        printf("Front element: %d\n", queue[front]);
+}
+
+void display()
+{
+    int i;
+
+    if (isEmpty())
+    {
+        printf("Queue is empty.\n");
+        return;
+    }
+
+    printf("Queue elements: ");
+
+    i = front;
+
+    while (1)
+    {
+        printf("%d ", queue[i]);
+
+        if (i == rear)
+            break;
+
+        i = (i + 1) % SIZE;
+    }
+
+    printf("\n");
+}
+
+int main()
+{
+    int choice, value;
+
+    do
+    {
+        printf("\n--- QUEUE MENU ---\n");
+        printf("1. Enqueue\n");
+        printf("2. Dequeue\n");
+        printf("3. isFull\n");
+        printf("4. isEmpty\n");
+        printf("5. Peek\n");
+        printf("6. Display\n");
+        printf("7. Exit\n");
+
+        printf("Enter your choice: ");
+
+        if (scanf("%d", &choice) != 1)
+        {
+            printf("Invalid input!\n");
+            return 1;
+        }
+
+        switch (choice)
+        {
+            case 1:
+                printf("Enter value: ");
+
+                if (scanf("%d", &value) != 1)
+                {
+                    printf("Invalid input!\n");
+                    return 1;
+                }
+
+                enqueue(value);
+                break;
+
+            case 2:
+                dequeue();
+                break;
+
+            case 3:
+                if (isFull())
+                    printf("Queue is full.\n");
+                else
+                    printf("Queue is not full.\n");
+                break;
+
+            case 4:
+                if (isEmpty())
+                    printf("Queue is empty.\n");
+                else
+                    printf("Queue is not empty.\n");
+                break;
+
+            case 5:
+                peek();
+                break;
+
+            case 6:
+                display();
+                break;
+
+            case 7:
+                printf("Exiting program.\n");
+                break;
+
+            default:
+                printf("Invalid choice!\n");
+        }
+
+    } while (choice != 7);
+
+    return 0;
+}
