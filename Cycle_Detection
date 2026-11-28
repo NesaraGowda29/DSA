@@ -1,0 +1,72 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+struct node
+{
+    int data;
+    struct node *next;
+};
+
+// Create a new node with given data
+struct node *getnode(int x)
+{
+    struct node *p = (struct node *)malloc(sizeof(struct node));
+
+    if (p == NULL)
+    {
+        printf("Memory allocation failed\n");
+        exit(1);
+    }
+
+    p->data = x;
+    p->next = NULL;
+
+    return p;
+}
+
+// Detect whether the linked list contains a cycle
+int hasCycle(struct node *head)
+{
+    struct node *slow = head;
+    struct node *fast = head;
+
+    while (fast != NULL && fast->next != NULL)
+    {
+        slow = slow->next;          // Moves one step
+        fast = fast->next->next;    // Moves two steps
+
+        if (slow == fast)
+        {
+            return 1;               // Cycle detected
+        }
+    }
+
+    return 0;                       // No cycle
+}
+
+int main()
+{
+    struct node *head, *t;
+
+    // Create linked list: 3 -> 7 -> 9 -> 12
+    head = getnode(3);
+    head->next = getnode(7);
+    head->next->next = getnode(9);
+    head->next->next->next = getnode(12);
+
+    // Make the list cyclic:
+    // 3 -> 7 -> 9 -> 12 -> 9 -> 12 -> ...
+    t = head->next->next->next;
+    t->next = head->next->next;
+
+    if (hasCycle(head))
+    {
+        printf("Cycle detected\n");
+    }
+    else
+    {
+        printf("No cycle\n");
+    }
+
+    return 0;
+}
