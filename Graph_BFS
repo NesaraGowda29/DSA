@@ -1,0 +1,58 @@
+#include <stdio.h>
+
+int a[10][10];   // Adjacency matrix
+int vis[10];     // Visited nodes
+int q[10];       // Queue
+int n;           // Number of cities/nodes
+
+// BFS traversal from starting node s
+void bfs(int s)
+{
+    int f = 0, r = 0, u, v;
+
+    vis[s] = 1;       // Mark starting node as visited
+    q[r++] = s;       // Insert starting node into queue
+
+    while (f < r)
+    {
+        u = q[f++];   // Remove front node from queue
+        printf("%d ", u);
+
+        // Visit all unvisited adjacent nodes
+        for (v = 0; v < n; v++)
+        {
+            if (a[u][v] && !vis[v])
+            {
+                vis[v] = 1;
+                q[r++] = v;
+            }
+        }
+    }
+}
+
+int main()
+{
+    int i, j, s;
+
+    printf("Enter number of cities: ");
+    scanf("%d", &n);
+
+    printf("Enter adjacency matrix:\n");
+    for (i = 0; i < n; i++)
+    {
+        for (j = 0; j < n; j++)
+        {
+            scanf("%d", &a[i][j]);
+        }
+    }
+
+    printf("Enter starting node: ");
+    scanf("%d", &s);
+
+    printf("Nodes reachable from %d: ", s);
+    bfs(s);
+
+    printf("\n");
+
+    return 0;
+}
