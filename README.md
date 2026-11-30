@@ -5,11 +5,6 @@
 **23 hands-on programs: linked lists, stacks, queues, trees, graphs, hashing, strings and recursion.**
 Every program is a single, self-contained .c file. Compile it, run it, and see the output.
 
-![Language](https://img.shields.io/badge/Language-C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Programs](https://img.shields.io/badge/Programs-23-2ea44f?style=for-the-badge)
-![Compiler](https://img.shields.io/badge/Compiler-GCC-orange?style=for-the-badge&logo=gnu&logoColor=white)
-![Topic](https://img.shields.io/badge/Topic-DSA-blueviolet?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Tested-success?style=for-the-badge)
 
 [Overview](#overview) · [Quick Start](#quick-start) · [Program Index](#program-index) · [Program Details](#program-details) · [Code Patterns](#code-patterns)
 
