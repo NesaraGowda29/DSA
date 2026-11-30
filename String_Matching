@@ -1,0 +1,101 @@
+#include <stdio.h>
+
+/* Function to find the length of a string */
+int stringLength(char str[])
+{
+    int i = 0;
+
+    while (str[i] != '\0')
+    {
+        i++;
+    }
+
+    return i;
+}
+
+/* Brute Force Pattern Matching and Replace */
+void findAndReplace(char str[], char pat[], char rep[])
+{
+    char result[1000];
+
+    int n = stringLength(str);
+    int m = stringLength(pat);
+    int r = stringLength(rep);
+
+    int i = 0;
+    int j;
+    int k = 0;
+    int found = 0;
+
+    while (i < n)
+    {
+        if (i <= n - m)
+        {
+            j = 0;
+
+            /* Compare PAT with STR */
+            while (j < m && str[i + j] == pat[j])
+            {
+                j++;
+            }
+
+            /* Pattern completely matched */
+            if (j == m)
+            {
+                found = 1;
+
+                if (k + r >= 999)
+                {
+                    printf("\nResult is too long for the buffer.\n");
+                    return;
+                }
+
+                /* Copy REP into result */
+                for (j = 0; j < r; j++)
+                {
+                    result[k++] = rep[j];
+                }
+
+                /* Skip matched PAT */
+                i = i + m;
+                continue;
+            }
+        }
+
+        /* No match at current position */
+        result[k++] = str[i];
+        i++;
+    }
+
+    result[k] = '\0';
+
+    if (found == 1)
+    {
+        printf("\nPattern found and replaced successfully.\n");
+        printf("Result = %s\n", result);
+    }
+    else
+    {
+        printf("\nPattern does not exist in the main string.\n");
+    }
+}
+
+int main()
+{
+    char STR[200];
+    char PAT[100];
+    char REP[100];
+
+    printf("Enter Main String (STR): ");
+    scanf(" %199[^\n]", STR);
+
+    printf("Enter Pattern String (PAT): ");
+    scanf(" %99[^\n]", PAT);
+
+    printf("Enter Replacement String (REP): ");
+    scanf(" %99[^\n]", REP);
+
+    findAndReplace(STR, PAT, REP);
+
+    return 0;
+}
