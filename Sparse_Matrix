@@ -1,0 +1,81 @@
+#include <stdio.h>
+
+int main()
+{
+    int matrix[10][10];
+
+    int rows, cols;
+    int i, j;
+
+    int zero = 0;
+    int nonZero = 0;
+
+    // Read number of rows
+    printf("Enter number of rows: ");
+    if (scanf("%d", &rows) != 1 || rows < 1 || rows > 10)
+    {
+        printf("Rows must be between 1 and 10.\n");
+        return 1;
+    }
+
+    // Read number of columns
+    printf("Enter number of columns: ");
+    if (scanf("%d", &cols) != 1 || cols < 1 || cols > 10)
+    {
+        printf("Columns must be between 1 and 10.\n");
+        return 1;
+    }
+
+    // Read matrix elements
+    printf("Enter the matrix elements:\n");
+
+    // i controls the rows
+    for (i = 0; i < rows; i++)
+    {
+        // j controls the columns
+        for (j = 0; j < cols; j++)
+        {
+            // Read matrix element at row i and column j
+            scanf("%d", &matrix[i][j]);
+
+            // Check whether the element is zero
+            if (matrix[i][j] == 0)
+            {
+                zero++;
+            }
+            else
+            {
+                nonZero++;
+            }
+        }
+    }
+
+    // Display the matrix
+    printf("\nGiven Matrix:\n");
+
+    for (i = 0; i < rows; i++)
+    {
+        for (j = 0; j < cols; j++)
+        {
+            printf("%d\t", matrix[i][j]);
+        }
+
+        printf("\n");
+    }
+
+    // Display counts
+    printf("\nNumber of zero elements = %d", zero);
+    printf("\nNumber of non-zero elements = %d", nonZero);
+
+    // Check whether matrix is sparse
+    if (zero > nonZero)
+    {
+        printf("\n\nThe given matrix is a SPARSE MATRIX.\n");
+    }
+    else
+    {
+        printf("\n\nThe given matrix is NOT a SPARSE MATRIX.\n");
+    }
+
+    return 0;
+}
