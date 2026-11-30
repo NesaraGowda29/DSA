@@ -1,0 +1,23 @@
+#include <stdio.h>
+#define MAX 100
+int ht[MAX];
+int main() {
+    int n, m, i, k, a;
+    printf("Enter number of records and table size: ");
+    scanf("%d %d", &n, &m);
+    for (i = 0; i < m; i++) ht[i] = -1;
+    for (i = 0; i < n; i++) {
+        printf("Enter 4-digit key: ");
+        scanf("%d", &k);
+        a = k % m;                    /* H(K) = K % M */
+        while (ht[a] != -1)
+            a = (a + 1) % m;          /* linear probing */
+        ht[a] = k;
+    }
+    for (i = 0; i < m; i++) {
+        if (ht[i] == -1) printf("%d -> empty\n", i);
+        else printf("%d -> %d\n", i, ht[i]);
+    }
+    return 0;
+}
+```[cite: 1]
