@@ -1,0 +1,136 @@
+#include <stdio.h>
+
+#define MAX 5
+
+int queue[MAX];
+int priority[MAX];
+int count = 0;
+
+// Insert an element into the priority queue
+void insert()
+{
+    int item, p;
+
+    if (count == MAX)
+    {
+        printf("Priority Queue is FULL!\n");
+        return;
+    }
+
+    printf("Enter item: ");
+    scanf("%d", &item);
+
+    printf("Enter priority (1 = highest): ");
+    scanf("%d", &p);
+
+    queue[count] = item;
+    priority[count] = p;
+    count++;
+
+    printf("Item inserted successfully!\n");
+}
+
+// Delete the highest-priority element
+void deleteItem()
+{
+    int i, pos = 0;
+
+    if (count == 0)
+    {
+        printf("Priority Queue is EMPTY!\n");
+        return;
+    }
+
+    // Find the highest-priority element
+    for (i = 1; i < count; i++)
+    {
+        if (priority[i] < priority[pos])
+        {
+            pos = i;
+        }
+    }
+
+    printf("Deleted item: %d\n", queue[pos]);
+
+    // Shift remaining elements
+    for (i = pos; i < count - 1; i++)
+    {
+        queue[i] = queue[i + 1];
+        priority[i] = priority[i + 1];
+    }
+
+    count--;
+}
+
+// Display queue elements
+void display()
+{
+    int i;
+
+    if (count == 0)
+    {
+        printf("Priority Queue is EMPTY!\n");
+        return;
+    }
+
+    printf("\nItem\tPriority\n");
+
+    for (i = 0; i < count; i++)
+    {
+        printf("%d\t%d\n", queue[i], priority[i]);
+    }
+}
+
+// Display queue status
+void status()
+{
+    printf("Total number of items: %d\n", count);
+}
+
+int main()
+{
+    int choice;
+
+    do
+    {
+        printf("\n--- PRIORITY QUEUE ---\n");
+        printf("1. Insert\n");
+        printf("2. Delete\n");
+        printf("3. Display\n");
+        printf("4. Status\n");
+        printf("5. Exit\n");
+
+        printf("Enter your choice: ");
+        if (scanf("%d", &choice) != 1)
+            return 0;
+
+        switch (choice)
+        {
+            case 1:
+                insert();
+                break;
+
+            case 2:
+                deleteItem();
+                break;
+
+            case 3:
+                display();
+                break;
+
+            case 4:
+                status();
+                break;
+
+            case 5:
+                printf("Exiting program...\n");
+                break;
+
+            default:
+                printf("Invalid choice!\n");
+        }
+
+    } while (choice != 5);
+
+    return 0;
+}
