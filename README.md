@@ -3,7 +3,7 @@
 # 🧠 Data Structures & Algorithms in C
 
 **23 hands-on programs: linked lists, stacks, queues, trees, graphs, hashing, strings and recursion.**
-Every program is a single, self-contained `.c` file. Compile it, run it, and see the output.
+Every program is a single, self-contained .c file. Compile it, run it, and see the output.
 
 ![Language](https://img.shields.io/badge/Language-C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Programs](https://img.shields.io/badge/Programs-23-2ea44f?style=for-the-badge)
@@ -20,7 +20,7 @@ Every program is a single, self-contained `.c` file. Compile it, run it, and see
 ## Overview
 
 This repository is a practice collection for the core topics of a Data Structures course.
-All programs are written in plain C (no external libraries except `math.h` for one program) and follow the same simple style, so they are easy to read, trace by hand and extend.
+All programs are written in plain C (no external libraries except math.h for one program) and follow the same simple style, so they are easy to read, trace by hand and extend.
 
 ```mermaid
 mindmap
@@ -57,7 +57,7 @@ mindmap
 
 > [!NOTE]
 > Every output shown in this README was produced by compiling and running the actual programs with GCC.
-> Lines starting with `Enter ...` are prompts; the values after them are what was typed.
+> Lines starting with Enter ... are prompts; the values after them are what was typed.
 
 ---
 
@@ -86,7 +86,7 @@ for f in *.c; do gcc "$f" -o "bin/${f%.c}" -lm; done
 ```
 
 > [!TIP]
-> `Postfix_Evaluation.c` uses `pow()` from `math.h`, so keep the `-lm` flag when compiling it on Linux/macOS.
+> Postfix_Evaluation.c uses pow() from math.h, so keep the -lm flag when compiling it on Linux/macOS.
 
 ### Repository structure
 
@@ -112,29 +112,29 @@ DSA/
 
 | # | Program | Category | Core idea | Interaction |
 |--:|---------|----------|-----------|-------------|
-| 1 | `Singly_Linked_List` | Linked Lists | Insert/delete at both ends | Menu |
-| 2 | `Doubly_Linked_List` | Linked Lists | `prev` and `next` pointers | Menu |
-| 3 | `Circular_Linked_List` | Linked Lists | Last node points back to first | Menu |
-| 4 | `Linked_List_Concatenation` | Linked Lists | Join two lists | Fixed demo |
-| 5 | `Cycle_Detection` | Linked Lists | Floyd's slow/fast pointers | Fixed demo |
-| 6 | `Stack_Operations` | Stacks | Array stack, LIFO | Menu |
-| 7 | `Stack_Palindrome` | Stacks | Reverse a string with a stack | Input |
-| 8 | `Postfix` | Stacks | Infix to postfix, priority method | Input |
-| 9 | `Infix_postfix` | Stacks | Infix to postfix, F()/G() method | Input |
-| 10 | `Postfix_Evaluation` | Stacks | Evaluate a postfix expression | Input |
-| 11 | `Circular_Queue` | Queues | Wrap-around array queue | Menu |
-| 12 | `Priority_Queue` | Queues | Delete the highest priority first | Menu |
-| 13 | `Queue_in_Doubly_Linked_List` | Queues | Queue with front and rear pointers | Menu |
-| 14 | `Binary_Search_Tree` | Trees | Insert, traversals, height, zigzag | Fixed demo |
-| 15 | `Graph_BFS` | Graphs | Breadth-first search on a matrix | Input |
-| 16 | `String_Functions` | Strings | Own `strlen`, `strcmp`, `strcat`, `strrev` | Menu |
-| 17 | `String_Matching` | Strings | Brute-force find and replace | Input |
-| 18 | `KMP_Pattern_Search` | Strings | LPS table + linear-time search | Input |
-| 19 | `Insertion_Sort` | Sorting | Shift and insert | Input |
-| 20 | `Hashing_Linear` | Hashing | `K % M` with linear probing | Input |
-| 21 | `Sparse_Matrix` | Arrays | Zero vs non-zero count | Input |
-| 22 | `Dynamic_Array_Memory` | Memory | `malloc` / `free` | Input |
-| 23 | `Recursion_Examples` | Recursion | Six classic recursive functions | Menu |
+| 1 | Singly_Linked_List | Linked Lists | Insert/delete at both ends | Menu |
+| 2 | Doubly_Linked_List | Linked Lists | prev and next pointers | Menu |
+| 3 | Circular_Linked_List | Linked Lists | Last node points back to first | Menu |
+| 4 | Linked_List_Concatenation | Linked Lists | Join two lists | Fixed demo |
+| 5 | Cycle_Detection | Linked Lists | Floyd's slow/fast pointers | Fixed demo |
+| 6 | Stack_Operations | Stacks | Array stack, LIFO | Menu |
+| 7 | Stack_Palindrome | Stacks | Reverse a string with a stack | Input |
+| 8 | Postfix | Stacks | Infix to postfix, priority method | Input |
+| 9 | Infix_postfix | Stacks | Infix to postfix, F()/G() method | Input |
+| 10 | Postfix_Evaluation | Stacks | Evaluate a postfix expression | Input |
+| 11 | Circular_Queue | Queues | Wrap-around array queue | Menu |
+| 12 | Priority_Queue | Queues | Delete the highest priority first | Menu |
+| 13 | Queue_in_Doubly_Linked_List | Queues | Queue with front and rear pointers | Menu |
+| 14 | Binary_Search_Tree | Trees | Insert, traversals, height, zigzag | Fixed demo |
+| 15 | Graph_BFS | Graphs | Breadth-first search on a matrix | Input |
+| 16 | String_Functions | Strings | Own strlen, strcmp, strcat, strrev | Menu |
+| 17 | String_Matching | Strings | Brute-force find and replace | Input |
+| 18 | KMP_Pattern_Search | Strings | LPS table + linear-time search | Input |
+| 19 | Insertion_Sort | Sorting | Shift and insert | Input |
+| 20 | Hashing_Linear | Hashing | K % M with linear probing | Input |
+| 21 | Sparse_Matrix | Arrays | Zero vs non-zero count | Input |
+| 22 | Dynamic_Array_Memory | Memory | malloc / free | Input |
+| 23 | Recursion_Examples | Recursion | Six classic recursive functions | Menu |
 
 ---
 
@@ -145,16 +145,16 @@ Click a program to expand it.
 ### Linked Lists
 
 <details>
-<summary><b>1 · Singly Linked List</b> &nbsp;·&nbsp; <code>Singly_Linked_List.c</code></summary>
+<summary><b>1 · Singly Linked List</b> &nbsp;·&nbsp; Singly_Linked_List.c</summary>
 
 <br>
 
 **What it does:** a menu-driven singly linked list with insert and delete at the front and rear, plus display.
 
 **How it works**
-- A global pointer `first` holds the head; `getnode()` allocates a node and checks that `malloc` succeeded.
-- Insert at front links the new node before `first`. Insert at rear walks to the last node.
-- Delete at rear keeps a `prev` pointer so the second-last node can be set to `NULL`.
+- A global pointer first holds the head; getnode() allocates a node and checks that malloc succeeded.
+- Insert at front links the new node before first. Insert at rear walks to the last node.
+- Delete at rear keeps a prev pointer so the second-last node can be set to NULL.
 
 ```text
 first -> [20] -> [10] -> [30] -> NULL
@@ -196,13 +196,13 @@ Linked List elements: 10 -> NULL
 
 **Extended description**
 
-A singly linked list stores each element in a separate node made of `data` and a `next` pointer. The only way in is the head pointer `first`; an empty list is simply `first == NULL`. `getnode()` sets `next = NULL` on every new node, so a fresh node is always safe to link. Because nodes are scattered in memory, nothing needs to be shifted when you insert, which is the main advantage over an array.
+A singly linked list stores each element in a separate node made of data and a next pointer. The only way in is the head pointer first; an empty list is simply first == NULL. getnode() sets next = NULL on every new node, so a fresh node is always safe to link. Because nodes are scattered in memory, nothing needs to be shifted when you insert, which is the main advantage over an array.
 
 **Step by step**
-1. *Insert front:* create node, read data, `newnode->next = first`, then `first = newnode`.
-2. *Insert rear:* create node, walk `temp` until `temp->next == NULL`, then `temp->next = newnode`.
-3. *Delete front:* save `first` in `temp`, move `first` forward, print and `free(temp)`.
-4. *Delete rear:* walk with two pointers (`prev`, `temp`) until `temp` is the last node, set `prev->next = NULL`, free `temp`.
+1. *Insert front:* create node, read data, newnode-&gt;next = first, then first = newnode.
+2. *Insert rear:* create node, walk temp until temp-&gt;next == NULL, then temp-&gt;next = newnode.
+3. *Delete front:* save first in temp, move first forward, print and free(temp).
+4. *Delete rear:* walk with two pointers (prev, temp) until temp is the last node, set prev-&gt;next = NULL, free temp.
 
 **Dry run**
 ```text
@@ -213,24 +213,24 @@ delete front     ->  removes 20   ->  10 -> 30
 delete rear      ->  removes 30   ->  10
 ```
 
-**Edge cases handled:** deleting from an empty list prints a message; deleting the only node resets `first` to `NULL`.
+**Edge cases handled:** deleting from an empty list prints a message; deleting the only node resets first to NULL.
 
 **Viva questions**
 - *Why is insert at rear O(n)?* There is no tail pointer, so the whole list must be walked.
-- *Why does delete at rear need `prev`?* A singly linked node cannot go backwards.
+- *Why does delete at rear need prev?* A singly linked node cannot go backwards.
 
 </details>
 
 <details>
-<summary><b>2 · Doubly Linked List</b> &nbsp;·&nbsp; <code>Doubly_Linked_List.c</code></summary>
+<summary><b>2 · Doubly Linked List</b> &nbsp;·&nbsp; Doubly_Linked_List.c</summary>
 
 <br>
 
 **What it does:** the same menu as the singly list, but every node knows both its neighbours.
 
 **How it works**
-- Each node stores `prev` and `next`, so a node can be removed without keeping a separate `prev` pointer while traversing.
-- Insert at front updates `first->prev`; delete at rear uses `temp->prev->next = NULL`.
+- Each node stores prev and next, so a node can be removed without keeping a separate prev pointer while traversing.
+- Insert at front updates first-&gt;prev; delete at rear uses temp-&gt;prev-&gt;next = NULL.
 
 ```text
 NULL <- [20] <-> [10] <-> [30] -> NULL
@@ -264,13 +264,13 @@ Doubly Linked List elements: 10 <-> NULL
 
 **Extended description**
 
-A doubly linked list adds a `prev` pointer to every node, so you can move in both directions. This makes some operations simpler (you never need a separate trailing pointer to delete a node) at the cost of one extra pointer of memory per node and more links to keep correct on every insert and delete.
+A doubly linked list adds a prev pointer to every node, so you can move in both directions. This makes some operations simpler (you never need a separate trailing pointer to delete a node) at the cost of one extra pointer of memory per node and more links to keep correct on every insert and delete.
 
 **Step by step**
-1. *Insert front:* `newnode->prev = NULL`, `newnode->next = first`; if the list was not empty set `first->prev = newnode`; then `first = newnode`.
-2. *Insert rear:* walk to the last node, set `temp->next = newnode` and `newnode->prev = temp`.
-3. *Delete front:* move `first` forward, set the new `first->prev = NULL`, free the old head.
-4. *Delete rear:* walk to the last node and use `temp->prev->next = NULL`, then free it.
+1. *Insert front:* newnode-&gt;prev = NULL, newnode-&gt;next = first; if the list was not empty set first-&gt;prev = newnode; then first = newnode.
+2. *Insert rear:* walk to the last node, set temp-&gt;next = newnode and newnode-&gt;prev = temp.
+3. *Delete front:* move first forward, set the new first-&gt;prev = NULL, free the old head.
+4. *Delete rear:* walk to the last node and use temp-&gt;prev-&gt;next = NULL, then free it.
 
 **Dry run**
 ```text
@@ -281,7 +281,7 @@ delete front     ->  NULL <- 10 <-> 30 -> NULL
 delete rear      ->  NULL <- 10 -> NULL
 ```
 
-**Edge cases handled:** empty list, and a list with a single node (both `prev` and `next` are `NULL`).
+**Edge cases handled:** empty list, and a list with a single node (both prev and next are NULL).
 
 **Viva questions**
 - *What is the advantage over a singly linked list?* Traversal in both directions and easy deletion of a known node.
@@ -290,15 +290,15 @@ delete rear      ->  NULL <- 10 -> NULL
 </details>
 
 <details>
-<summary><b>3 · Circular Linked List</b> &nbsp;·&nbsp; <code>Circular_Linked_List.c</code></summary>
+<summary><b>3 · Circular Linked List</b> &nbsp;·&nbsp; Circular_Linked_List.c</summary>
 
 <br>
 
-**What it does:** a singly linked list whose last node points back to the first node, so there is no `NULL` at the end.
+**What it does:** a singly linked list whose last node points back to the first node, so there is no NULL at the end.
 
 **How it works**
-- Insert and delete at the front must first walk to the last node so its `next` can be re-pointed to the new `first`.
-- Traversal uses a `do { ... } while (temp != first)` loop, because a normal `while (temp != NULL)` would never stop.
+- Insert and delete at the front must first walk to the last node so its next can be re-pointed to the new first.
+- Traversal uses a do { ... } while (temp != first) loop, because a normal while (temp != NULL) would never stop.
 
 ```mermaid
 graph LR
@@ -333,15 +333,15 @@ Circular Linked List elements: 10 -> (back to first)
 
 **Extended description**
 
-In a circular linked list the last node points back to the first, so there is no `NULL` at the end. Starting from any node you can reach every other node. This is the structure behind round-robin scheduling and music playlists that loop.
+In a circular linked list the last node points back to the first, so there is no NULL at the end. Starting from any node you can reach every other node. This is the structure behind round-robin scheduling and music playlists that loop.
 
-Because this program keeps only `first` (no tail pointer), anything that touches the last node must first walk the whole ring to find it, which is why all operations are O(n).
+Because this program keeps only first (no tail pointer), anything that touches the last node must first walk the whole ring to find it, which is why all operations are O(n).
 
 **Step by step**
-1. *Insert into an empty list:* `first = newnode; newnode->next = first` (the node points to itself).
-2. *Insert front:* walk to the last node, set `newnode->next = first`, `last->next = newnode`, then `first = newnode`.
-3. *Delete front:* walk to the last node, move `first` forward, set `last->next = first`, free the old head.
-4. *Display:* use `do { ... } while (temp != first)`. A normal `while (temp != NULL)` would loop forever.
+1. *Insert into an empty list:* first = newnode; newnode-&gt;next = first (the node points to itself).
+2. *Insert front:* walk to the last node, set newnode-&gt;next = first, last-&gt;next = newnode, then first = newnode.
+3. *Delete front:* walk to the last node, move first forward, set last-&gt;next = first, free the old head.
+4. *Display:* use do { ... } while (temp != first). A normal while (temp != NULL) would loop forever.
 
 **Dry run**
 ```text
@@ -355,19 +355,19 @@ delete rear      ->  removes 30, node 10 points to itself
 **Edge cases handled:** empty list, and a single node that points to itself.
 
 **Viva questions**
-- *Why a `do-while` for display?* The start and end condition are the same node, so the first node must be printed before the check.
+- *Why a do-while for display?* The start and end condition are the same node, so the first node must be printed before the check.
 - *Where is a circular list used?* Round-robin CPU scheduling, circular buffers, multiplayer turn order.
 
 </details>
 
 <details>
-<summary><b>4 · Linked List Concatenation</b> &nbsp;·&nbsp; <code>Linked_List_Concatenation.c</code></summary>
+<summary><b>4 · Linked List Concatenation</b> &nbsp;·&nbsp; Linked_List_Concatenation.c</summary>
 
 <br>
 
-**What it does:** builds `1 -> 2 -> 3` and `4 -> 5`, joins them, prints the result and frees every node.
+**What it does:** builds 1 -&gt; 2 -&gt; 3 and 4 -&gt; 5, joins them, prints the result and frees every node.
 
-**How it works:** if either list is empty the other is returned; otherwise the code walks to the tail of list 1 and sets `tail->next = head2`. Time: O(length of list 1).
+**How it works:** if either list is empty the other is returned; otherwise the code walks to the tail of list 1 and sets tail-&gt;next = head2. Time: O(length of list 1).
 
 **Output**
 
@@ -384,10 +384,10 @@ Concatenated list: 1 -> 2 -> 3 -> 4 -> 5 -> NULL
 Concatenation joins two lists into one by linking the tail of the first list to the head of the second. No data is copied; only one pointer changes. The function returns the head of the combined list.
 
 **Step by step**
-1. If `head1` is `NULL`, return `head2`. If `head2` is `NULL`, return `head1`.
-2. Walk `temp` to the last node of list 1.
-3. Set `temp->next = head2`.
-4. Return `head1`.
+1. If head1 is NULL, return head2. If head2 is NULL, return head1.
+2. Walk temp to the last node of list 1.
+3. Set temp-&gt;next = head2.
+4. Return head1.
 
 **Dry run**
 ```text
@@ -397,22 +397,22 @@ tail of list1 is 3
 result: 1 -> 2 -> 3 -> 4 -> 5 -> NULL
 ```
 
-**Good practice shown:** at the end the program frees the combined list once. Freeing `head2` separately would be a double free, because its nodes now belong to the joined list.
+**Good practice shown:** at the end the program frees the combined list once. Freeing head2 separately would be a double free, because its nodes now belong to the joined list.
 
 **Viva questions**
 - *Can this be O(1)?* Yes, if the list keeps a tail pointer.
-- *What happens to the original `head2` variable?* It still points into the combined list, so it must not be freed again.
+- *What happens to the original head2 variable?* It still points into the combined list, so it must not be freed again.
 
 </details>
 
 <details>
-<summary><b>5 · Cycle Detection (Floyd)</b> &nbsp;·&nbsp; <code>Cycle_Detection.c</code></summary>
+<summary><b>5 · Cycle Detection (Floyd)</b> &nbsp;·&nbsp; Cycle_Detection.c</summary>
 
 <br>
 
-**What it does:** builds the list `3 -> 7 -> 9 -> 12`, links `12` back to `9`, and checks whether the list has a cycle.
+**What it does:** builds the list 3 -&gt; 7 -&gt; 9 -&gt; 12, links 12 back to 9, and checks whether the list has a cycle.
 
-**How it works (tortoise and hare):** `slow` moves one step and `fast` moves two. If there is a cycle they must meet; if `fast` reaches `NULL` there is none. Time O(n), extra space O(1).
+**How it works (tortoise and hare):** slow moves one step and fast moves two. If there is a cycle they must meet; if fast reaches NULL there is none. Time O(n), extra space O(1).
 
 ```mermaid
 graph LR
@@ -429,14 +429,14 @@ Cycle detected
 
 **Extended description**
 
-Floyd's cycle detection (the tortoise and hare) finds a loop in a linked list without extra memory. `slow` advances one node per step and `fast` advances two. If the list has no cycle, `fast` falls off the end (`NULL`). If it has a cycle, `fast` enters the loop and keeps gaining one node on `slow` per step, so they must eventually land on the same node.
+Floyd's cycle detection (the tortoise and hare) finds a loop in a linked list without extra memory. slow advances one node per step and fast advances two. If the list has no cycle, fast falls off the end (NULL). If it has a cycle, fast enters the loop and keeps gaining one node on slow per step, so they must eventually land on the same node.
 
 **Step by step**
-1. Start `slow` and `fast` at the head.
-2. Repeat while `fast` and `fast->next` are not `NULL`: `slow = slow->next`, `fast = fast->next->next`.
-3. If `slow == fast`, a cycle exists. If the loop ends, there is none.
+1. Start slow and fast at the head.
+2. Repeat while fast and fast-&gt;next are not NULL: slow = slow-&gt;next, fast = fast-&gt;next-&gt;next.
+3. If slow == fast, a cycle exists. If the loop ends, there is none.
 
-**Dry run** on `3 -> 7 -> 9 -> 12 -> (back to 9)`
+**Dry run** on 3 -&gt; 7 -&gt; 9 -&gt; 12 -&gt; (back to 9)
 ```text
 start : slow = 3,  fast = 3
 step 1: slow = 7,  fast = 9
@@ -454,13 +454,13 @@ step 2: slow = 9,  fast = 9   (12 -> 9)   => meet, cycle detected
 ### Stacks and Expressions
 
 <details>
-<summary><b>6 · Stack Operations</b> &nbsp;·&nbsp; <code>Stack_Operations.c</code></summary>
+<summary><b>6 · Stack Operations</b> &nbsp;·&nbsp; Stack_Operations.c</summary>
 
 <br>
 
 **What it does:** an array stack of size 5 with push, pop and display. It reports *Stack Overflow* and *Stack Underflow*.
 
-**How it works:** `top` starts at `-1`. Push does `top++` then stores; pop reads `stack[top]` then does `top--`. Every operation is O(1).
+**How it works:** top starts at -1. Push does top++ then stores; pop reads stack\[top\] then does top--. Every operation is O(1).
 
 **Sample run**
 
@@ -498,12 +498,12 @@ Stack Underflow
 
 **Extended description**
 
-A stack is a last-in, first-out (LIFO) structure: the newest item is the first to leave. Here it is built on an array of size 5 with an integer `top` that tracks the index of the last item (`-1` means empty). All operations touch only the top, so each is O(1).
+A stack is a last-in, first-out (LIFO) structure: the newest item is the first to leave. Here it is built on an array of size 5 with an integer top that tracks the index of the last item (-1 means empty). All operations touch only the top, so each is O(1).
 
 **Step by step**
-1. *Push:* if `top == MAX - 1` print *Stack Overflow*; otherwise `top++` and store the value.
-2. *Pop:* if `top == -1` print *Stack Underflow*; otherwise print `stack[top]` and `top--`.
-3. *Display:* print from `top` down to `0`, so the newest element appears first.
+1. *Push:* if top == MAX - 1 print *Stack Overflow*; otherwise top++ and store the value.
+2. *Pop:* if top == -1 print *Stack Underflow*; otherwise print stack\[top\] and top--.
+3. *Display:* print from top down to 0, so the newest element appears first.
 
 **Dry run**
 ```text
@@ -513,7 +513,7 @@ push 30 -> [10 20 30]      top = 2
 pop     -> removes 30      top = 1
 ```
 
-**Note:** `pop` does not erase the old value from the array; it just lowers `top`, and the slot is overwritten by the next push.
+**Note:** pop does not erase the old value from the array; it just lowers top, and the slot is overwritten by the next push.
 
 **Viva questions**
 - *Give three uses of a stack.* Function call stack, undo operations, bracket matching and expression evaluation.
@@ -522,13 +522,13 @@ pop     -> removes 30      top = 1
 </details>
 
 <details>
-<summary><b>7 · Stack Palindrome</b> &nbsp;·&nbsp; <code>Stack_Palindrome.c</code></summary>
+<summary><b>7 · Stack Palindrome</b> &nbsp;·&nbsp; Stack_Palindrome.c</summary>
 
 <br>
 
 **What it does:** pushes every character of a word onto a stack, pops them back (which gives the word reversed) and compares with the original.
 
-**How it works:** if every popped character matches `str[i]`, the word reads the same both ways. Time O(n). Input is a single word (no spaces).
+**How it works:** if every popped character matches str\[i\], the word reads the same both ways. Time O(n). Input is a single word (no spaces).
 
 **Output**
 
@@ -549,10 +549,10 @@ hello is not a palindrome
 A stack reverses the order of whatever is pushed into it. Push every character of a word, then pop them all: the characters come out in reverse. If the reversed word equals the original, it is a palindrome.
 
 **Step by step**
-1. Read a single word with `scanf("%49s")`.
+1. Read a single word with scanf("%49s").
 2. Push each character, left to right.
-3. Pop one character at a time and compare it with `str[i]`.
-4. On the first mismatch set `flag = 0` and stop. If all match, it is a palindrome.
+3. Pop one character at a time and compare it with str\[i\].
+4. On the first mismatch set flag = 0 and stop. If all match, it is a palindrome.
 
 **Dry run**
 ```text
@@ -560,7 +560,7 @@ madam : push m a d a m  -> pops give m a d a m  -> all equal    => palindrome
 hello : push h e l l o  -> first pop gives o     -> o != h       => not a palindrome
 ```
 
-**Limits:** the check is case-sensitive (`Madam` is not a palindrome here) and spaces are not supported because `%s` stops at whitespace.
+**Limits:** the check is case-sensitive (Madam is not a palindrome here) and spaces are not supported because %s stops at whitespace.
 
 **Viva questions**
 - *Can you do this without a stack?* Yes, with two pointers from both ends; the stack version just demonstrates LIFO reversal.
@@ -569,7 +569,7 @@ hello : push h e l l o  -> first pop gives o     -> o != h       => not a palind
 </details>
 
 <details>
-<summary><b>8 · Infix to Postfix (priority method)</b> &nbsp;·&nbsp; <code>Postfix.c</code></summary>
+<summary><b>8 · Infix to Postfix (priority method)</b> &nbsp;·&nbsp; Postfix.c</summary>
 
 <br>
 
@@ -577,14 +577,14 @@ hello : push h e l l o  -> first pop gives o     -> o != h       => not a palind
 
 **How it works**
 - Operands go straight to the output.
-- `(` is pushed; `)` pops until `(`.
-- For an operator, pop while the stack top has higher priority, or equal priority (except `^`, which is right-associative), then push.
+- ( is pushed; ) pops until (.
+- For an operator, pop while the stack top has higher priority, or equal priority (except ^, which is right-associative), then push.
 
 | Operator | Priority |
 |----------|----------|
-| `+` `-` | 1 |
-| `*` `/` `%` | 2 |
-| `^` | 3 |
+| + - | 1 |
+| \* / % | 2 |
+| ^ | 3 |
 
 **Output**
 
@@ -604,14 +604,14 @@ Postfix expression = abcd^*+
 
 Computers evaluate postfix (reverse Polish) expressions easily because the order of operations is already built into the order of symbols; no brackets are needed. This program converts a normal infix expression to postfix using an operator stack and a priority number for each operator.
 
-**Step by step** (for each character `ch`)
+**Step by step** (for each character ch)
 1. *Operand* (letter or digit): copy it straight to the output.
-2. `(`: push it.
-3. `)`: pop operators to the output until `(` is found, then discard `(`.
-4. *Operator:* while the stack top is not `(` and has higher priority (or equal priority, except for `^`), pop it to the output; then push `ch`.
+2. (: push it.
+3. ): pop operators to the output until ( is found, then discard (.
+4. *Operator:* while the stack top is not ( and has higher priority (or equal priority, except for ^), pop it to the output; then push ch.
 5. At the end, pop everything left on the stack to the output.
 
-**Dry run** on `(a+b)*c-d/e`
+**Dry run** on (a+b)\*c-d/e
 ```text
 (      push (                         stack: (
 a      output a                       out:   a
@@ -627,34 +627,34 @@ e      output e                       out:   a b + c * d e
 end    pop / then -                   out:   a b + c * d e / -
 ```
 
-**Why `^` is special:** it is right-associative, so `a^b^c` becomes `abc^^`. The check `ch != '^'` stops equal-priority `^` operators from being popped early.
+**Why ^ is special:** it is right-associative, so a^b^c becomes abc^^. The check ch != '^' stops equal-priority ^ operators from being popped early.
 
 **Limits:** no spaces allowed, no check that the expression is valid, stack size 50.
 
 **Viva questions**
-- *What is the postfix of `a+b*c`?* `abc*+`.
+- *What is the postfix of a+b\*c?* abc\*+.
 - *Which algorithm is this?* A form of Dijkstra's shunting-yard algorithm.
 
 </details>
 
 <details>
-<summary><b>9 · Infix to Postfix (F/G method)</b> &nbsp;·&nbsp; <code>Infix_postfix.c</code></summary>
+<summary><b>9 · Infix to Postfix (F/G method)</b> &nbsp;·&nbsp; Infix_postfix.c</summary>
 
 <br>
 
-**What it does:** the same conversion as program 8, but using two precedence functions: `F()` for the symbol *on the stack* and `G()` for the symbol *coming in*.
+**What it does:** the same conversion as program 8, but using two precedence functions: F() for the symbol *on the stack* and G() for the symbol *coming in*.
 
-**How it works:** a `#` sentinel sits at the bottom of the stack. While `F(top) > G(symbol)` the top is popped to the output. If the values differ the symbol is pushed; if they are equal (a matching `(` and `)`) the top is just discarded.
+**How it works:** a # sentinel sits at the bottom of the stack. While F(top) &gt; G(symbol) the top is popped to the output. If the values differ the symbol is pushed; if they are equal (a matching ( and )) the top is just discarded.
 
-| Symbol | `F()` in-stack | `G()` incoming |
+| Symbol | F() in-stack | G() incoming |
 |--------|:--:|:--:|
-| `+` `-` | 2 | 1 |
-| `*` `/` | 4 | 3 |
-| `^` `$` | 5 | 6 |
-| `(` | 0 | 9 |
-| `)` | n/a | 0 |
+| + - | 2 | 1 |
+| \* / | 4 | 3 |
+| ^ $ | 5 | 6 |
+| ( | 0 | 9 |
+| ) | n/a | 0 |
 | operand | 8 | 7 |
-| `#` | -1 | n/a |
+| # | -1 | n/a |
 
 **Output**
 
@@ -669,17 +669,17 @@ Postfix Expression: ab+c*de/-
 
 **Extended description**
 
-This is the same conversion as program 8, but the decision to pop is made by two functions instead of one priority table. `F()` gives the precedence of a symbol that is *already on the stack*; `G()` gives the precedence of the symbol *arriving now*. The two numbers differ on purpose: for left-associative operators `F` is higher than `G`, so an equal operator already on the stack is popped first; for `^` it is the other way round, which gives right-to-left grouping.
+This is the same conversion as program 8, but the decision to pop is made by two functions instead of one priority table. F() gives the precedence of a symbol that is *already on the stack*; G() gives the precedence of the symbol *arriving now*. The two numbers differ on purpose: for left-associative operators F is higher than G, so an equal operator already on the stack is popped first; for ^ it is the other way round, which gives right-to-left grouping.
 
-A `#` at the bottom of the stack acts as a sentinel with the lowest value (`-1`), so the stack never needs an emptiness check.
+A # at the bottom of the stack acts as a sentinel with the lowest value (-1), so the stack never needs an emptiness check.
 
 **Step by step** (for each incoming symbol)
-1. While `F(top) > G(symbol)`, pop the top to the output.
-2. If `F(top) != G(symbol)`, push the symbol.
-3. Otherwise the values are equal (a matching `(` and `)`), so just discard the top.
-4. At the end pop everything above `#`.
+1. While F(top) &gt; G(symbol), pop the top to the output.
+2. If F(top) != G(symbol), push the symbol.
+3. Otherwise the values are equal (a matching ( and )), so just discard the top.
+4. At the end pop everything above #.
 
-**Dry run** on `a+b*c`
+**Dry run** on a+b\*c
 ```text
 a   F(#)=-1 is not > 7, push a        stack: # a
 +   F(a)=8 > 1, pop a                 out: a        push +   stack: # +
@@ -689,22 +689,22 @@ c   push c                            stack: # + * c
 end pop c, *, +                       out: a b c * +
 ```
 
-**Trick to notice:** operands have `F = 8`, higher than any incoming operator's `G`, so an operand sitting on the stack is always popped as soon as the next symbol arrives. That is how operands reach the output in order.
+**Trick to notice:** operands have F = 8, higher than any incoming operator's G, so an operand sitting on the stack is always popped as soon as the next symbol arrives. That is how operands reach the output in order.
 
 **Viva questions**
-- *Why `F(+)=2` but `G(+)=1`?* So an equal-precedence `+` already on the stack is popped before the new one is pushed (left-to-right).
-- *Why `G('(') = 9` but `F('(') = 0`?* An incoming `(` must always be pushed, but once on the stack it must not be popped by any operator.
+- *Why F(+)=2 but G(+)=1?* So an equal-precedence + already on the stack is popped before the new one is pushed (left-to-right).
+- *Why G('(') = 9 but F('(') = 0?* An incoming ( must always be pushed, but once on the stack it must not be popped by any operator.
 
 </details>
 
 <details>
-<summary><b>10 · Postfix Evaluation</b> &nbsp;·&nbsp; <code>Postfix_Evaluation.c</code></summary>
+<summary><b>10 · Postfix Evaluation</b> &nbsp;·&nbsp; Postfix_Evaluation.c</summary>
 
 <br>
 
-**What it does:** evaluates a postfix expression made of single-digit numbers and the operators `+ - * / % ^`.
+**What it does:** evaluates a postfix expression made of single-digit numbers and the operators + - \* / % ^.
 
-**How it works:** digits are pushed; an operator pops `b` then `a`, computes `a op b` and pushes the result. The last value left on the stack is the answer.
+**How it works:** digits are pushed; an operator pops b then a, computes a op b and pushes the result. The last value left on the stack is the answer.
 
 ```text
 23*54*+9-   ->   (2*3) + (5*4) - 9   =   17
@@ -724,12 +724,12 @@ Result = 17
 Evaluating postfix needs just one stack of numbers. Scan left to right: every digit is pushed, and every operator takes the top two values, computes, and pushes the result back. When the scan ends, exactly one value remains: the answer.
 
 **Step by step**
-1. Read the expression as one string (`%49s`, no spaces).
-2. For a digit: push `digit - '0'`.
-3. For an operator: pop `b` first, then `a`, compute `a op b` (order matters for `-`, `/`, `%`, `^`), and push the result.
+1. Read the expression as one string (%49s, no spaces).
+2. For a digit: push digit - '0'.
+3. For an operator: pop b first, then a, compute a op b (order matters for -, /, %, ^), and push the result.
 4. Print the value left on the stack.
 
-**Dry run** on `23*54*+9-`
+**Dry run** on 23\*54\*+9-
 ```text
 2 3      push 2, push 3                   stack: 2 3
 *        b=3, a=2  ->  6                  stack: 6
@@ -740,24 +740,24 @@ Evaluating postfix needs just one stack of numbers. Scan left to right: every di
 -        b=9, a=26 ->  17                 stack: 17
 ```
 
-**Limits:** operands must be single digits; division or modulus by zero will crash; results are `int`; there is no check for an invalid expression.
+**Limits:** operands must be single digits; division or modulus by zero will crash; results are int; there is no check for an invalid expression.
 
 **Viva questions**
-- *Why pop `b` before `a`?* The second operand is on top of the stack.
-- *Evaluate `82/3-`.* `8/2 = 4`, then `4 - 3 = 1`.
+- *Why pop b before a?* The second operand is on top of the stack.
+- *Evaluate 82/3-.* 8/2 = 4, then 4 - 3 = 1.
 
 </details>
 
 ### Queues
 
 <details>
-<summary><b>11 · Circular Queue</b> &nbsp;·&nbsp; <code>Circular_Queue.c</code></summary>
+<summary><b>11 · Circular Queue</b> &nbsp;·&nbsp; Circular_Queue.c</summary>
 
 <br>
 
-**What it does:** an array queue of size 5 where `front` and `rear` wrap around with `% SIZE`, so freed slots are reused.
+**What it does:** an array queue of size 5 where front and rear wrap around with % SIZE, so freed slots are reused.
 
-**How it works:** full when `(rear + 1) % SIZE == front`; empty when `front == -1`. All operations are O(1).
+**How it works:** full when (rear + 1) % SIZE == front; empty when front == -1. All operations are O(1).
 
 ```mermaid
 graph LR
@@ -799,12 +799,12 @@ Exiting program.
 A plain array queue wastes space: after a few dequeues the front slots are empty but the rear has hit the end of the array. A circular queue fixes this by wrapping the indexes around with the modulo operator, so freed slots at the front are reused.
 
 **Step by step**
-1. *Enqueue:* if full, print *Overflow*. If empty, set `front = 0`. Then `rear = (rear + 1) % SIZE` and store the value.
-2. *Dequeue:* if empty, print *Underflow*. If `front == rear` the queue had one item, so reset both to `-1`. Otherwise `front = (front + 1) % SIZE`.
-3. *Full test:* `(rear + 1) % SIZE == front`. *Empty test:* `front == -1`.
-4. *Display:* start at `front` and step with `% SIZE` until `rear` is printed.
+1. *Enqueue:* if full, print *Overflow*. If empty, set front = 0. Then rear = (rear + 1) % SIZE and store the value.
+2. *Dequeue:* if empty, print *Underflow*. If front == rear the queue had one item, so reset both to -1. Otherwise front = (front + 1) % SIZE.
+3. *Full test:* (rear + 1) % SIZE == front. *Empty test:* front == -1.
+4. *Display:* start at front and step with % SIZE until rear is printed.
 
-**Dry run** (`SIZE = 5`)
+**Dry run** (SIZE = 5)
 ```text
 enqueue 10..50      -> slots 0..4 filled, front = 0, rear = 4  (full)
 dequeue, dequeue    -> removes 10 and 20, front = 2
@@ -814,12 +814,12 @@ queue now reads     -> 30 40 50 60
 
 **Viva questions**
 - *Why is a circular queue better than a linear queue?* It reuses freed space.
-- *How is "full" told apart from "empty"?* Empty is `front == -1`; full is when `rear + 1` would land on `front`.
+- *How is "full" told apart from "empty"?* Empty is front == -1; full is when rear + 1 would land on front.
 
 </details>
 
 <details>
-<summary><b>12 · Priority Queue</b> &nbsp;·&nbsp; <code>Priority_Queue.c</code></summary>
+<summary><b>12 · Priority Queue</b> &nbsp;·&nbsp; Priority_Queue.c</summary>
 
 <br>
 
@@ -865,9 +865,9 @@ In a priority queue, order of arrival does not decide who leaves first: priority
 This version is the simplest implementation: insertion is just "add at the end", and all the work is done at deletion time.
 
 **Step by step**
-1. *Insert:* if `count == MAX` the queue is full; otherwise store item and priority at index `count` and increment `count`.
-2. *Delete:* scan all items for the smallest priority number (`pos`), print that item, shift everything after it one place left, decrement `count`.
-3. *Ties:* the comparison is strict (`<`), so among equal priorities the earliest inserted item wins (first come, first served).
+1. *Insert:* if count == MAX the queue is full; otherwise store item and priority at index count and increment count.
+2. *Delete:* scan all items for the smallest priority number (pos), print that item, shift everything after it one place left, decrement count.
+3. *Ties:* the comparison is strict (&lt;), so among equal priorities the earliest inserted item wins (first come, first served).
 
 **Dry run**
 ```text
@@ -885,13 +885,13 @@ left    -> (40, p3), (25, p2)
 </details>
 
 <details>
-<summary><b>13 · Queue using Doubly Linked List</b> &nbsp;·&nbsp; <code>Queue_in_Doubly_Linked_List.c</code></summary>
+<summary><b>13 · Queue using Doubly Linked List</b> &nbsp;·&nbsp; Queue_in_Doubly_Linked_List.c</summary>
 
 <br>
 
 **What it does:** a dynamic queue with no fixed size. Insert at the rear, delete from the front.
 
-**How it works:** global `front` and `rear` pointers make both insert and delete O(1). When the last node is removed, `rear` is reset to `NULL`.
+**How it works:** global front and rear pointers make both insert and delete O(1). When the last node is removed, rear is reset to NULL.
 
 **Sample run**
 
@@ -930,12 +930,12 @@ Exiting program.
 
 **Extended description**
 
-A queue is first-in, first-out (FIFO). Built on a linked list it has no size limit, unlike the array queues. Two global pointers make it fast: `rear` for inserting and `front` for deleting, so both operations are O(1) and no traversal is needed.
+A queue is first-in, first-out (FIFO). Built on a linked list it has no size limit, unlike the array queues. Two global pointers make it fast: rear for inserting and front for deleting, so both operations are O(1) and no traversal is needed.
 
 **Step by step**
-1. *Insert:* create a node. If the queue is empty (`rear == NULL`) set `front = rear = newNode`. Otherwise link it after `rear`, set its `prev`, and move `rear`.
-2. *Delete:* if empty print a message. Otherwise remove the node at `front`, move `front` forward, clear the new front's `prev`; if the queue became empty also set `rear = NULL`. Free the node.
-3. *Display:* walk from `front` to the end.
+1. *Insert:* create a node. If the queue is empty (rear == NULL) set front = rear = newNode. Otherwise link it after rear, set its prev, and move rear.
+2. *Delete:* if empty print a message. Otherwise remove the node at front, move front forward, clear the new front's prev; if the queue became empty also set rear = NULL. Free the node.
+3. *Display:* walk from front to the end.
 
 **Dry run**
 ```text
@@ -945,22 +945,22 @@ delete, delete        queue empty, front = rear = NULL
 delete                "Queue is empty! Cannot delete."
 ```
 
-**Note:** a queue only needs forward links, so a singly linked list with a tail would be enough. The `prev` pointer here makes it easy to extend into a deque (insert and delete at both ends).
+**Note:** a queue only needs forward links, so a singly linked list with a tail would be enough. The prev pointer here makes it easy to extend into a deque (insert and delete at both ends).
 
 **Viva questions**
-- *Why keep a `rear` pointer?* Without it, every insert would walk the whole list.
-- *What must be reset when the last node is deleted?* Both `front` and `rear`.
+- *Why keep a rear pointer?* Without it, every insert would walk the whole list.
+- *What must be reset when the last node is deleted?* Both front and rear.
 
 </details>
 
 ### Trees and Graphs
 
 <details>
-<summary><b>14 · Binary Search Tree</b> &nbsp;·&nbsp; <code>Binary_Search_Tree.c</code></summary>
+<summary><b>14 · Binary Search Tree</b> &nbsp;·&nbsp; Binary_Search_Tree.c</summary>
 
 <br>
 
-**What it does:** inserts `6 9 5 2 8 15 24 14 7 8 5 2` (duplicates are ignored), then prints all traversals, searches for `7` and reports the height.
+**What it does:** inserts 6 9 5 2 8 15 24 14 7 8 5 2 (duplicates are ignored), then prints all traversals, searches for 7 and reports the height.
 
 **How it works**
 - Insert and search go left for smaller keys, right for larger keys.
@@ -999,16 +999,16 @@ Height = 4
 
 **Extended description**
 
-A binary search tree (BST) keeps its keys ordered: everything in a node's left subtree is smaller, everything in the right subtree is larger. That ordering lets insert and search discard half of the remaining tree at each step. This program inserts a list that contains duplicates (`8`, `5`, `2` appear twice), and the duplicates are simply ignored, leaving 9 nodes.
+A binary search tree (BST) keeps its keys ordered: everything in a node's left subtree is smaller, everything in the right subtree is larger. That ordering lets insert and search discard half of the remaining tree at each step. This program inserts a list that contains duplicates (8, 5, 2 appear twice), and the duplicates are simply ignored, leaving 9 nodes.
 
 **Step by step**
-1. *Insert:* if the spot is empty create a node; if `x < data` go left; if `x > data` go right; if equal do nothing.
+1. *Insert:* if the spot is empty create a node; if x &lt; data go left; if x &gt; data go right; if equal do nothing.
 2. *Inorder (L, Root, R):* prints keys in sorted order. *Preorder (Root, L, R)* and *Postorder (L, R, Root)* print in the other two orders.
-3. *Height:* `1 + max(height(left), height(right))`, with `0` for an empty tree.
-4. *Search:* an iterative loop that goes left or right until the key is found or `NULL` is reached.
+3. *Height:* 1 + max(height(left), height(right)), with 0 for an empty tree.
+4. *Search:* an iterative loop that goes left or right until the key is found or NULL is reached.
 5. *Zigzag:* a queue processes the tree level by level; each level is written into a buffer left-to-right or right-to-left, flipping direction every level.
 
-**Dry run of the inserts** (`6 9 5 2 8 15 24 14 7 ...`)
+**Dry run of the inserts** (6 9 5 2 8 15 24 14 7 ...)
 ```text
 6 is the root
 9 > 6  -> right of 6        5 < 6 -> left of 6        2 < 6, 2 < 5 -> left of 5
@@ -1034,7 +1034,7 @@ level 4: 7 14 24 -> 24 14 7   (right to left)
 </details>
 
 <details>
-<summary><b>15 · Graph BFS</b> &nbsp;·&nbsp; <code>Graph_BFS.c</code></summary>
+<summary><b>15 · Graph BFS</b> &nbsp;·&nbsp; Graph_BFS.c</summary>
 
 <br>
 
@@ -1068,12 +1068,12 @@ Nodes reachable from 0: 0 1 2 3 4
 
 **Extended description**
 
-Breadth-first search (BFS) explores a graph in layers: first the start node, then all its neighbours, then their neighbours, and so on. It uses a queue to remember which nodes to visit next, and a `vis[]` array so no node is queued twice. The graph is stored as an adjacency matrix: `a[u][v] = 1` means there is an edge from `u` to `v`.
+Breadth-first search (BFS) explores a graph in layers: first the start node, then all its neighbours, then their neighbours, and so on. It uses a queue to remember which nodes to visit next, and a vis\[\] array so no node is queued twice. The graph is stored as an adjacency matrix: a\[u\]\[v\] = 1 means there is an edge from u to v.
 
 **Step by step**
 1. Mark the start node visited and put it in the queue.
-2. While the queue is not empty: remove the front node `u` and print it.
-3. For every `v` from `0` to `n-1`: if `a[u][v] == 1` and `v` is not visited, mark it and enqueue it.
+2. While the queue is not empty: remove the front node u and print it.
+3. For every v from 0 to n-1: if a\[u\]\[v\] == 1 and v is not visited, mark it and enqueue it.
 4. The printed nodes are all the nodes reachable from the start, in BFS order.
 
 **Dry run** (edges 0-1, 0-2, 1-3, 2-4, start at 0)
@@ -1099,13 +1099,13 @@ output: 0 1 2 3 4
 ### Strings and Searching
 
 <details>
-<summary><b>16 · String Functions</b> &nbsp;·&nbsp; <code>String_Functions.c</code></summary>
+<summary><b>16 · String Functions</b> &nbsp;·&nbsp; String_Functions.c</summary>
 
 <br>
 
-**What it does:** re-implements four library functions by hand, without `string.h`: length, compare, concatenate and reverse.
+**What it does:** re-implements four library functions by hand, without string.h: length, compare, concatenate and reverse.
 
-**How it works:** each function walks the character array until `'\0'`. Compare returns the difference of the first mismatching characters; reverse swaps from both ends toward the middle. Concatenation is blocked if the result would not fit the 100-char buffer.
+**How it works:** each function walks the character array until '\0'. Compare returns the difference of the first mismatching characters; reverse swaps from both ends toward the middle. Concatenation is blocked if the result would not fit the 100-char buffer.
 
 **Sample run**
 
@@ -1145,13 +1145,13 @@ Program terminated.
 
 **Extended description**
 
-C strings are character arrays that end with the special character `'\0'`. The standard library functions all rely on that terminator. This program rewrites four of them by hand so you can see exactly how they work.
+C strings are character arrays that end with the special character '\0'. The standard library functions all rely on that terminator. This program rewrites four of them by hand so you can see exactly how they work.
 
 **How each function works**
-1. `my_strlen`: count characters until `'\0'` is reached.
-2. `my_strcmp`: compare character by character; at the first difference return `str1[i] - str2[i]`; if one string ends first, the terminator makes it the smaller. A result of `0` means equal.
-3. `my_strcat`: find the end of `str1`, copy `str2` after it, and write a new `'\0'`. The menu checks the combined length first so the 100-character buffer cannot overflow.
-4. `my_strrev`: two indexes, `start` and `end`, swap their characters and move toward each other until they meet.
+1. my_strlen: count characters until '\0' is reached.
+2. my_strcmp: compare character by character; at the first difference return str1\[i\] - str2\[i\]; if one string ends first, the terminator makes it the smaller. A result of 0 means equal.
+3. my_strcat: find the end of str1, copy str2 after it, and write a new '\0'. The menu checks the combined length first so the 100-character buffer cannot overflow.
+4. my_strrev: two indexes, start and end, swap their characters and move toward each other until they meet.
 
 **Dry run**
 ```text
@@ -1159,22 +1159,22 @@ strcmp("apple", "banana"):  'a' (97) - 'b' (98) = -1   -> first is smaller
 strrev("stressed"):         swap s<->d, t<->e, r<->s, e<->r  ->  desserts
 ```
 
-**Input detail:** `scanf(" %99[^\n]")` reads a whole line including spaces; the leading space skips leftover whitespace, and `99` prevents buffer overflow.
+**Input detail:** scanf(" %99\[^\n\]") reads a whole line including spaces; the leading space skips leftover whitespace, and 99 prevents buffer overflow.
 
 **Viva questions**
-- *What does `strcmp` return for equal strings?* `0`.
-- *What happens if the `'\0'` is missing?* Functions run past the end of the array: undefined behaviour.
+- *What does strcmp return for equal strings?* 0.
+- *What happens if the '\0' is missing?* Functions run past the end of the array: undefined behaviour.
 
 </details>
 
 <details>
-<summary><b>17 · String Matching (Find &amp; Replace)</b> &nbsp;·&nbsp; <code>String_Matching.c</code></summary>
+<summary><b>17 · String Matching (Find &amp; Replace)</b> &nbsp;·&nbsp; String_Matching.c</summary>
 
 <br>
 
-**What it does:** finds every occurrence of a pattern `PAT` in a string `STR` and replaces it with `REP`.
+**What it does:** finds every occurrence of a pattern PAT in a string STR and replaces it with REP.
 
-**How it works:** brute force. At each position compare `PAT` character by character; on a full match copy `REP` to the result and skip `m` characters, otherwise copy one character. Time O(n·m).
+**How it works:** brute force. At each position compare PAT character by character; on a full match copy REP to the result and skip m characters, otherwise copy one character. Time O(n·m).
 
 **Output**
 
@@ -1191,16 +1191,16 @@ Result = the cog sog on the mog
 
 **Extended description**
 
-This is the brute-force (naive) pattern matching algorithm, extended to replace every match. At each position of the main string `STR` it tries to match the whole pattern `PAT`. When it matches, the replacement `REP` is written to a result buffer and the matched characters are skipped. When it does not, one character is copied and the position moves by one.
+This is the brute-force (naive) pattern matching algorithm, extended to replace every match. At each position of the main string STR it tries to match the whole pattern PAT. When it matches, the replacement REP is written to a result buffer and the matched characters are skipped. When it does not, one character is copied and the position moves by one.
 
 **Step by step**
-1. Compute the lengths `n`, `m` and `r`.
-2. At position `i` (only while `i <= n - m`), compare `PAT[j]` with `STR[i + j]` for `j = 0 .. m-1`.
-3. Full match: copy `REP` into `result`, jump `i` forward by `m`, set `found = 1`.
-4. No match: copy `STR[i]` into `result` and do `i++`.
+1. Compute the lengths n, m and r.
+2. At position i (only while i &lt;= n - m), compare PAT\[j\] with STR\[i + j\] for j = 0 .. m-1.
+3. Full match: copy REP into result, jump i forward by m, set found = 1.
+4. No match: copy STR\[i\] into result and do i++.
 5. Print the result if anything was found, otherwise say the pattern does not exist.
 
-**Dry run** (`STR = "the cat sat on the mat"`, `PAT = "at"`, `REP = "og"`)
+**Dry run** (STR = "the cat sat on the mat", PAT = "at", REP = "og")
 ```text
 "the c" copied -> "at" matches at index 5  -> write "og"
 " s"   copied  -> "at" matches at index 9  -> write "og"
@@ -1213,13 +1213,13 @@ result: the cog sog on the mog
 **Complexity:** O(n · m) in the worst case, which KMP (next program) improves.
 
 **Viva questions**
-- *What is the worst case input for brute force?* Text `AAAAAAB…` with pattern `AAAB`: many partial matches.
-- *Why is the loop limit `i <= n - m`?* A match cannot start closer than `m` characters from the end.
+- *What is the worst case input for brute force?* Text AAAAAAB… with pattern AAAB: many partial matches.
+- *Why is the loop limit i &lt;= n - m?* A match cannot start closer than m characters from the end.
 
 </details>
 
 <details>
-<summary><b>18 · KMP Pattern Search</b> &nbsp;·&nbsp; <code>KMP_Pattern_Search.c</code></summary>
+<summary><b>18 · KMP Pattern Search</b> &nbsp;·&nbsp; KMP_Pattern_Search.c</summary>
 
 <br>
 
@@ -1256,19 +1256,19 @@ Pattern does not exist in the main string.
 Brute force throws away what it learned after a mismatch and starts again one position later. KMP keeps that knowledge. It first builds the **LPS** (longest proper prefix that is also a suffix) table for the pattern. When a mismatch happens, the table says how many characters of the pattern are already known to match, so the pattern index jumps back to that point while the text index never moves backwards.
 
 **Step by step**
-1. *Build LPS:* `lps[0] = 0`. For each next character, if it matches the character at `len`, then `len++` and `lps[i] = len`. On a mismatch with `len > 0`, set `len = lps[len-1]` and retry; with `len == 0`, `lps[i] = 0`.
-2. *Search:* compare `text[i]` with `pattern[j]`. On a match advance both. If `j == m`, return `i - j`.
-3. On a mismatch: if `j > 0` set `j = lps[j-1]`, otherwise advance `i`.
+1. *Build LPS:* lps\[0\] = 0. For each next character, if it matches the character at len, then len++ and lps\[i\] = len. On a mismatch with len &gt; 0, set len = lps\[len-1\] and retry; with len == 0, lps\[i\] = 0.
+2. *Search:* compare text\[i\] with pattern\[j\]. On a match advance both. If j == m, return i - j.
+3. On a mismatch: if j &gt; 0 set j = lps\[j-1\], otherwise advance i.
 
-**LPS table for `ABABCABAB`**
+**LPS table for ABABCABAB**
 ```text
 index   0 1 2 3 4 5 6 7 8
 char    A B A B C A B A B
 lps     0 0 1 2 0 1 2 3 4
 ```
-For example `lps[3] = 2` because `AB` is both a prefix and a suffix of `ABAB`.
+For example lps\[3\] = 2 because AB is both a prefix and a suffix of ABAB.
 
-**Dry run of the first mismatch** (text `ABABDABAC...`)
+**Dry run of the first mismatch** (text ABABDABAC...)
 ```text
 text[0..3] = ABAB matches pattern[0..3], so j = 4
 text[4] = D, pattern[4] = C  -> mismatch
@@ -1282,20 +1282,20 @@ The match is finally found starting at index 10.
 
 **Viva questions**
 - *What is the time complexity of KMP?* O(n + m).
-- *What does `lps[i]` mean?* The length of the longest proper prefix of `pattern[0..i]` that is also its suffix.
+- *What does lps\[i\] mean?* The length of the longest proper prefix of pattern\[0..i\] that is also its suffix.
 
 </details>
 
 ### Sorting, Hashing, Memory and Recursion
 
 <details>
-<summary><b>19 · Insertion Sort</b> &nbsp;·&nbsp; <code>Insertion_Sort.c</code></summary>
+<summary><b>19 · Insertion Sort</b> &nbsp;·&nbsp; Insertion_Sort.c</summary>
 
 <br>
 
 **What it does:** sorts up to 100 integers in ascending order.
 
-**How it works:** take `key = a[i]`, shift every larger element on the left one place right, then drop `key` into the gap. Best case O(n) (already sorted), worst case O(n²).
+**How it works:** take key = a\[i\], shift every larger element on the left one place right, then drop key into the gap. Best case O(n) (already sorted), worst case O(n²).
 
 **Output**
 
@@ -1319,13 +1319,13 @@ Array after Insertion Sort in ascending order:
 Insertion sort works the way many people sort playing cards in their hand: keep the left part sorted, pick up the next card, and slide it left until it sits in the right place. The array is divided into a sorted part (left) and an unsorted part (right), and the sorted part grows by one element per pass.
 
 **Step by step**
-1. Start at `i = 1` (a single element is already sorted).
-2. Save `key = a[i]` and set `j = i - 1`.
-3. While `j >= 0` and `a[j] > key`, shift `a[j]` one place right and do `j--`.
-4. Place `key` at `a[j + 1]`.
-5. Repeat for every `i` up to `n - 1`.
+1. Start at i = 1 (a single element is already sorted).
+2. Save key = a\[i\] and set j = i - 1.
+3. While j &gt;= 0 and a\[j\] &gt; key, shift a\[j\] one place right and do j--.
+4. Place key at a\[j + 1\].
+5. Repeat for every i up to n - 1.
 
-**Dry run** on `64 25 12 22 11 90`
+**Dry run** on 64 25 12 22 11 90
 ```text
 start      64 25 12 22 11 90
 i=1 (25)   25 64 12 22 11 90
@@ -1344,13 +1344,13 @@ i=5 (90)   11 12 22 25 64 90    (already in place)
 </details>
 
 <details>
-<summary><b>20 · Hashing with Linear Probing</b> &nbsp;·&nbsp; <code>Hashing_Linear.c</code></summary>
+<summary><b>20 · Hashing with Linear Probing</b> &nbsp;·&nbsp; Hashing_Linear.c</summary>
 
 <br>
 
-**What it does:** stores 4-digit keys in a hash table of size `M` using `H(K) = K % M`. If the slot is taken (a collision) it tries the next slot, wrapping around.
+**What it does:** stores 4-digit keys in a hash table of size M using H(K) = K % M. If the slot is taken (a collision) it tries the next slot, wrapping around.
 
-**How it works:** the table starts filled with `-1` (empty). Keys `1234` and `1241` both hash to slot 2, so `1241` moves to slot 3; likewise `9999` hashes to 3 and moves to 4.
+**How it works:** the table starts filled with -1 (empty). Keys 1234 and 1241 both hash to slot 2, so 1241 moves to slot 3; likewise 9999 hashes to 3 and moves to 4.
 
 **Output** *(5 records, table size 7)*
 
@@ -1377,14 +1377,14 @@ Enter 4-digit key: 9999
 
 **Extended description**
 
-A hash table stores each key at a position computed directly from the key, so lookup can be close to O(1). The hash function here is `H(K) = K % M`, where `M` is the table size. Two different keys can give the same slot; this is a **collision**. Linear probing resolves it by trying the next slot (`a + 1`), wrapping around with `% m`, until an empty one is found.
+A hash table stores each key at a position computed directly from the key, so lookup can be close to O(1). The hash function here is H(K) = K % M, where M is the table size. Two different keys can give the same slot; this is a **collision**. Linear probing resolves it by trying the next slot (a + 1), wrapping around with % m, until an empty one is found.
 
 **Step by step**
-1. Fill the table with `-1` to mean "empty".
-2. For each key compute `a = k % m`.
-3. While `ht[a] != -1`, do `a = (a + 1) % m`.
-4. Store the key at `ht[a]`.
-5. Print every slot, showing `empty` for `-1`.
+1. Fill the table with -1 to mean "empty".
+2. For each key compute a = k % m.
+3. While ht\[a\] != -1, do a = (a + 1) % m.
+4. Store the key at ht\[a\].
+5. Print every slot, showing empty for -1.
 
 **Dry run** (table size 7)
 ```text
@@ -1395,7 +1395,7 @@ A hash table stores each key at a position computed directly from the key, so lo
 9999 % 7 = 3   slot 3 taken        -> try 4, free -> store at 4
 ```
 
-**Limits:** the number of records must not exceed the table size (otherwise the probe loop never ends), and `m` is at most 100. Only insertion and display are implemented; there is no search or delete.
+**Limits:** the number of records must not exceed the table size (otherwise the probe loop never ends), and m is at most 100. Only insertion and display are implemented; there is no search or delete.
 
 **Viva questions**
 - *What is primary clustering?* Long runs of occupied slots form, making later probes longer.
@@ -1404,7 +1404,7 @@ A hash table stores each key at a position computed directly from the key, so lo
 </details>
 
 <details>
-<summary><b>21 · Sparse Matrix Check</b> &nbsp;·&nbsp; <code>Sparse_Matrix.c</code></summary>
+<summary><b>21 · Sparse Matrix Check</b> &nbsp;·&nbsp; Sparse_Matrix.c</summary>
 
 <br>
 
@@ -1439,9 +1439,9 @@ A sparse matrix is one in which most elements are zero. Real sparse matrices (gr
 
 **Step by step**
 1. Read and validate the rows and columns (1 to 10 each).
-2. While reading each element, count it as `zero` or `nonZero`.
+2. While reading each element, count it as zero or nonZero.
 3. Print the matrix with a tab between columns.
-4. If `zero > nonZero` print *SPARSE*, otherwise *NOT SPARSE*.
+4. If zero &gt; nonZero print *SPARSE*, otherwise *NOT SPARSE*.
 
 **Dry run**
 ```text
@@ -1450,7 +1450,7 @@ A sparse matrix is one in which most elements are zero. Real sparse matrices (gr
 0 0 3
 ```
 
-**Note:** some textbooks define sparse as "more than two thirds zeros". The rule used here is the more common classroom one. A natural next step is to store only the non-zero entries as `(row, column, value)` triples.
+**Note:** some textbooks define sparse as "more than two thirds zeros". The rule used here is the more common classroom one. A natural next step is to store only the non-zero entries as (row, column, value) triples.
 
 **Viva questions**
 - *Why store a sparse matrix differently?* To save memory and skip useless zero operations.
@@ -1459,13 +1459,13 @@ A sparse matrix is one in which most elements are zero. Real sparse matrices (gr
 </details>
 
 <details>
-<summary><b>22 · Dynamic Array Memory</b> &nbsp;·&nbsp; <code>Dynamic_Array_Memory.c</code></summary>
+<summary><b>22 · Dynamic Array Memory</b> &nbsp;·&nbsp; Dynamic_Array_Memory.c</summary>
 
 <br>
 
-**What it does:** asks for the size at run time, allocates an `int` array with `malloc`, reads and prints it, then releases it with `free` and sets the pointer to `NULL`.
+**What it does:** asks for the size at run time, allocates an int array with malloc, reads and prints it, then releases it with free and sets the pointer to NULL.
 
-**How it works:** the size is validated, the result of `malloc` is checked for `NULL`, and freeing then nulling the pointer avoids a dangling pointer.
+**How it works:** the size is validated, the result of malloc is checked for NULL, and freeing then nulling the pointer avoids a dangling pointer.
 
 **Output**
 
@@ -1488,27 +1488,27 @@ Memory has been successfully released.
 
 **Extended description**
 
-Normal arrays need a size known when you write the program. With `malloc` the size can come from the user at run time, and the memory lives on the **heap** until you release it. The pattern to remember is: *ask, allocate, check, use, free, null*.
+Normal arrays need a size known when you write the program. With malloc the size can come from the user at run time, and the memory lives on the **heap** until you release it. The pattern to remember is: *ask, allocate, check, use, free, null*.
 
 **Step by step**
-1. Read `n` and reject anything that is not a positive integer.
-2. `arr = malloc(n * sizeof(int))`.
-3. If `arr == NULL` the system is out of memory, so print a message and stop.
-4. Read the `n` values with `arr[i]` (a pointer can be indexed like an array).
-5. Print them, then `free(arr)` and set `arr = NULL`.
+1. Read n and reject anything that is not a positive integer.
+2. arr = malloc(n \* sizeof(int)).
+3. If arr == NULL the system is out of memory, so print a message and stop.
+4. Read the n values with arr\[i\] (a pointer can be indexed like an array).
+5. Print them, then free(arr) and set arr = NULL.
 
-**Why set the pointer to `NULL`?** After `free`, the pointer still holds the old address (a *dangling pointer*). Using it would be undefined behaviour; setting it to `NULL` makes an accidental use fail loudly instead.
+**Why set the pointer to NULL?** After free, the pointer still holds the old address (a *dangling pointer*). Using it would be undefined behaviour; setting it to NULL makes an accidental use fail loudly instead.
 
-**Common mistakes this avoids:** forgetting to free (memory leak), freeing twice (double free), using memory after free, and not checking `malloc`'s return value.
+**Common mistakes this avoids:** forgetting to free (memory leak), freeing twice (double free), using memory after free, and not checking malloc's return value.
 
 **Viva questions**
-- *Difference between `malloc` and `calloc`?* `calloc` zero-initialises and takes a count and a size.
-- *How do you resize the array?* With `realloc`.
+- *Difference between malloc and calloc?* calloc zero-initialises and takes a count and a size.
+- *How do you resize the array?* With realloc.
 
 </details>
 
 <details>
-<summary><b>23 · Recursion Examples</b> &nbsp;·&nbsp; <code>Recursion_Examples.c</code></summary>
+<summary><b>23 · Recursion Examples</b> &nbsp;·&nbsp; Recursion_Examples.c</summary>
 
 <br>
 
@@ -1516,12 +1516,12 @@ Normal arrays need a size known when you write the program. With `malloc` the si
 
 | Option | Function | Recursive idea | Example |
 |:-:|----------|----------------|---------|
-| 1 | Factorial | `n * f(n-1)` | `5 -> 120` |
-| 2 | Fibonacci series | `f(n-1) + f(n-2)` | `8 terms -> 0 1 1 2 3 5 8 13` |
-| 3 | Sum of first N | `n + sum(n-1)` | `10 -> 55` |
-| 4 | Reverse a number | pass `rev*10 + n%10` | `1234 -> 4321` |
-| 5 | GCD | `gcd(b, a % b)` | `12, 18 -> 6` |
-| 6 | Tower of Hanoi | move `n-1`, move disk, move `n-1` | `3 disks -> 7 moves` |
+| 1 | Factorial | n \* f(n-1) | 5 -&gt; 120 |
+| 2 | Fibonacci series | f(n-1) + f(n-2) | 8 terms -&gt; 0 1 1 2 3 5 8 13 |
+| 3 | Sum of first N | n + sum(n-1) | 10 -&gt; 55 |
+| 4 | Reverse a number | pass rev\*10 + n%10 | 1234 -&gt; 4321 |
+| 5 | GCD | gcd(b, a % b) | 12, 18 -&gt; 6 |
+| 6 | Tower of Hanoi | move n-1, move disk, move n-1 | 3 disks -&gt; 7 moves |
 
 **Sample run**
 
@@ -1572,12 +1572,12 @@ A recursive function solves a problem by calling itself on a smaller version of 
 
 | Function | Base case | Recursive case |
 |----------|-----------|----------------|
-| `factorial(n)` | `n == 0` returns 1 | `n * factorial(n-1)` |
-| `fibonacci(n)` | `n <= 1` returns `n` | `fibonacci(n-1) + fibonacci(n-2)` |
-| `sum(n)` | `n == 0` returns 0 | `n + sum(n-1)` |
-| `reverse(n, rev)` | `n == 0` returns `rev` | `reverse(n/10, rev*10 + n%10)` |
-| `gcd(a, b)` | `b == 0` returns `a` | `gcd(b, a % b)` (Euclid) |
-| `tower(n, A, B, C)` | `n == 1`: move one disk | move `n-1` to the spare peg, move disk `n`, move `n-1` on top |
+| factorial(n) | n == 0 returns 1 | n \* factorial(n-1) |
+| fibonacci(n) | n &lt;= 1 returns n | fibonacci(n-1) + fibonacci(n-2) |
+| sum(n) | n == 0 returns 0 | n + sum(n-1) |
+| reverse(n, rev) | n == 0 returns rev | reverse(n/10, rev\*10 + n%10) |
+| gcd(a, b) | b == 0 returns a | gcd(b, a % b) (Euclid) |
+| tower(n, A, B, C) | n == 1: move one disk | move n-1 to the spare peg, move disk n, move n-1 on top |
 
 **Dry runs**
 ```text
@@ -1587,10 +1587,10 @@ gcd(12, 18) -> gcd(18, 12) -> gcd(12, 6) -> gcd(6, 0) = 6
 ```
 
 **Why the input limits exist**
-- Factorial is limited to 20 because `21!` no longer fits in an `unsigned long long`.
+- Factorial is limited to 20 because 21! no longer fits in an unsigned long long.
 - Fibonacci is limited to 40 terms because this version is exponential (O(2ⁿ)); it recomputes the same values many times.
 - Tower of Hanoi needs 2ⁿ - 1 moves, so 10 disks already print 1023 lines.
-- `reverse` drops trailing zeros (`1200` becomes `21`) because they become leading zeros.
+- reverse drops trailing zeros (1200 becomes 21) because they become leading zeros.
 
 **Viva questions**
 - *What is the call stack?* The memory area that stores each active function call; deep recursion can exhaust it.
@@ -1606,12 +1606,12 @@ The same few building blocks repeat across the repository. Once you know them, e
 
 | Pattern | What it looks like | Where it is used |
 |---------|--------------------|------------------|
-| **Menu loop** | `do { ... } while (choice != N)` or `while (1)` with a `switch` | Programs 1, 2, 3, 6, 11, 12, 13, 16, 23 |
-| **Global head pointer** | `struct node *first = NULL;` shared by all functions | Programs 1, 2, 3 |
-| **Safe node creation** | `getnode()` / `createNode()` calls `malloc` and exits if it returns `NULL` | Programs 1 to 5, 13 |
-| **Array + index (stack/queue)** | `top`, or `front` / `rear`, with overflow and underflow checks | Programs 6, 7, 11, 12 |
-| **Input validation** | `if (scanf("%d", &n) != 1 || n < 1)` before using a value | Programs 11, 19, 21, 22, 23 |
-| **Two-pointer technique** | `slow`/`fast`, or `start`/`end` | Programs 5, 16 |
+| **Menu loop** | do { ... } while (choice != N) or while (1) with a switch | Programs 1, 2, 3, 6, 11, 12, 13, 16, 23 |
+| **Global head pointer** | struct node \*first = NULL; shared by all functions | Programs 1, 2, 3 |
+| **Safe node creation** | getnode() / createNode() calls malloc and exits if it returns NULL | Programs 1 to 5, 13 |
+| **Array + index (stack/queue)** | top, or front / rear, with overflow and underflow checks | Programs 6, 7, 11, 12 |
+| **Input validation** | if (scanf("%d", &amp;n) != 1 \|\| n &lt; 1) before using a value | Programs 11, 19, 21, 22, 23 |
+| **Two-pointer technique** | slow/fast, or start/end | Programs 5, 16 |
 | **Queue-based traversal** | an array queue drives level-by-level visiting | Programs 14 (zigzag), 15 (BFS) |
 | **Recursion** | the function calls itself on a smaller input | Programs 14, 23 |
 
@@ -1646,7 +1646,7 @@ If you are new to the topic, this order builds each idea on the previous one:
 
 ## Contributing
 
-Ideas that fit this repository: delete and search in the BST, DFS for the graph, binary search, quicksort and merge sort, stack using a linked list. Fork the repo, add a new `.c` file in the same style, include a sample output in this README and open a pull request.
+Ideas that fit this repository: delete and search in the BST, DFS for the graph, binary search, quicksort and merge sort, stack using a linked list. Fork the repo, add a new .c file in the same style, include a sample output in this README and open a pull request.
 
 ---
 
@@ -1654,6 +1654,6 @@ Ideas that fit this repository: delete and search in the BST, DFS for the graph,
 
 **If this repository helped you, please give it a ⭐**
 
-Made with ❤️ and C by [Nesara M Gowda](https://github.com/NesaraGowda29)
+Made by [Nesara M Gowda](https://github.com/NesaraGowda29)
 
 </div>
