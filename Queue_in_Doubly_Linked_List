@@ -1,0 +1,95 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+struct Node {
+    int data;
+    struct Node *prev;
+    struct Node *next;
+};
+
+struct Node *front = NULL;
+struct Node *rear = NULL;
+
+struct Node* createNode(int value) {
+    struct Node *newNode = (struct Node*)malloc(sizeof(struct Node));
+    if (newNode == NULL) {
+        printf("Memory allocation failed!\n");
+        exit(0);
+    }
+    newNode->data = value;
+    newNode->prev = NULL;
+    newNode->next = NULL;
+    return newNode;
+}
+
+void insert(int value) {
+    struct Node *newNode = createNode(value);
+    if (rear == NULL) {
+        front = rear = newNode;
+    } else {
+        rear->next = newNode;
+        newNode->prev = rear;
+        rear = newNode;
+    }
+    printf("Inserted %d into queue.\n", value);
+}
+
+void delete_node() {
+    if (front == NULL) {
+        printf("Queue is empty! Cannot delete.\n");
+        return;
+    }
+
+    struct Node *temp = front;
+    printf("Deleted %d from queue.\n", temp->data);
+
+    front = front->next;
+
+    if (front != NULL)
+        front->prev = NULL;
+    else
+        rear = NULL;
+
+    free(temp);
+}
+
+void display() {
+    if (front == NULL) {
+        printf("Queue is empty.\n");
+        return;
+    }
+
+    struct Node *temp = front;
+    printf("Queue elements: ");
+    while (temp != NULL) {
+        printf("%d ", temp->data);
+        temp = temp->next;
+    }
+    printf("\n");
+}
+
+int main() {
+    int choice, value;
+
+    while (1) {
+        printf("\n--- Queue Using Doubly Linked List ---\n");
+        printf("1. Insert\n");
+        printf("2. Delete\n");
+        printf("3. Display\n");
+        printf("4. Exit\n");
+        printf("Enter your choice: ");
+        if (scanf("%d", &choice) != 1)
+            return 0;
+
+        switch (choice) {
+        case 1: printf("Enter value to insert: ");
+                scanf("%d", &value);
+                insert(value); break;
+        case 2: delete_node(); break;
+        case 3: display(); break;
+        case 4: printf("Exiting program.\n"); exit(0);
+        default:printf("Invalid choice! Please try again.\n");
+        }
+    }
+    return 0;
+}
