@@ -66,7 +66,7 @@ mindmap
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/DSA.git
+git clone https://github.com/NesaraGowda29/DSA.git
 cd DSA
 ```
 
