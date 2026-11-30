@@ -1,0 +1,123 @@
+#include <stdio.h>
+
+/* Function to find string length */
+int stringLength(char str[])
+{
+    int i = 0;
+
+    while (str[i] != '\0')
+    {
+        i++;
+    }
+
+    return i;
+}
+
+/* Function to construct LPS array */
+void computeLPS(char pattern[], int m, int lps[])
+{
+    int len = 0;
+    int i = 1;
+
+    lps[0] = 0;
+
+    while (i < m)
+    {
+        if (pattern[i] == pattern[len])
+        {
+            len++;
+            lps[i] = len;
+            i++;
+        }
+        else
+        {
+            if (len != 0)
+            {
+                len = lps[len - 1];
+            }
+            else
+            {
+                lps[i] = 0;
+                i++;
+            }
+        }
+    }
+}
+
+/* KMP Pattern Matching */
+int KMP(char text[], char pattern[])
+{
+    int n = stringLength(text);
+    int m = stringLength(pattern);
+
+    int lps[100];
+
+    int i = 0;
+    int j = 0;
+
+    computeLPS(pattern, m, lps);
+
+    printf("\nLPS Array: ");
+
+    for (i = 0; i < m; i++)
+    {
+        printf("%d ", lps[i]);
+    }
+
+    printf("\n");
+
+    i = 0;
+    j = 0;
+
+    while (i < n)
+    {
+        if (text[i] == pattern[j])
+        {
+            i++;
+            j++;
+        }
+
+        if (j == m)
+        {
+            return i - j;
+        }
+        else if (i < n && text[i] != pattern[j])
+        {
+            if (j != 0)
+            {
+                j = lps[j - 1];
+            }
+            else
+            {
+                i++;
+            }
+        }
+    }
+
+    return -1;
+}
+
+int main()
+{
+    char text[200];
+    char pattern[100];
+
+    printf("Enter Main String: ");
+    scanf(" %[^\n]", text);
+
+    printf("Enter Pattern String: ");
+    scanf(" %[^\n]", pattern);
+
+    int position = KMP(text, pattern);
+
+    if (position != -1)
+    {
+        printf("Pattern found at position %d\n", position);
+    }
+    else
+    {
+        printf("Pattern does not exist in the main string.\n");
+    }
+
+    return 0;
+}
