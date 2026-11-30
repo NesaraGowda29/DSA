@@ -1,0 +1,26 @@
+#include <stdio.h>
+#include <string.h>
+#define MAX 50
+char stack[MAX];
+int top = -1;
+void push(char c) {
+    if (top == MAX - 1) { printf("Stack Overflow\n"); return; }
+    stack[++top] = c;
+}
+char pop() {
+    if (top == -1) { printf("Stack Underflow\n"); return '\0'; }
+    return stack[top--];
+}
+int main() {
+    char str[MAX];
+    int i, n, flag = 1;
+    printf("Enter a string: ");
+    scanf("%49s", str);
+    n = strlen(str);
+    for (i = 0; i < n; i++) push(str[i]);
+    for (i = 0; i < n; i++)
+        if (str[i] != pop()) { flag = 0; break; }
+    if (flag) printf("%s is a palindrome\n", str);
+    else printf("%s is not a palindrome\n", str);
+    return 0;
+}
